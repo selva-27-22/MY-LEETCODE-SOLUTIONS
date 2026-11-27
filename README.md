@@ -55,6 +55,7 @@ This repository consists of my own  solutions for leetcode problems.
 | [3533-snake-in-matrix](https://github.com/selva-27-22/MY-LEETCODE-SOLUTIONS/tree/master/3533-snake-in-matrix) |
 | [3606-coupon-code-validator](https://github.com/selva-27-22/MY-LEETCODE-SOLUTIONS/tree/master/3606-coupon-code-validator) |
 | [3713-longest-balanced-substring-i](https://github.com/selva-27-22/MY-LEETCODE-SOLUTIONS/tree/master/3713-longest-balanced-substring-i) |
+| [3794-reverse-string-prefix](https://github.com/selva-27-22/MY-LEETCODE-SOLUTIONS/tree/master/3794-reverse-string-prefix) |
 ## Simulation
 |  |
 | ------- |
@@ -236,6 +237,7 @@ This repository consists of my own  solutions for leetcode problems.
 | [0908-middle-of-the-linked-list](https://github.com/selva-27-22/MY-LEETCODE-SOLUTIONS/tree/master/0908-middle-of-the-linked-list) |
 | [2442-number-of-arithmetic-triplets](https://github.com/selva-27-22/MY-LEETCODE-SOLUTIONS/tree/master/2442-number-of-arithmetic-triplets) |
 | [2917-count-pairs-whose-sum-is-less-than-target](https://github.com/selva-27-22/MY-LEETCODE-SOLUTIONS/tree/master/2917-count-pairs-whose-sum-is-less-than-target) |
+| [3794-reverse-string-prefix](https://github.com/selva-27-22/MY-LEETCODE-SOLUTIONS/tree/master/3794-reverse-string-prefix) |
 ## Counting
 |  |
 | ------- |
