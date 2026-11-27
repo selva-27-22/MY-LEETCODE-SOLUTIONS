@@ -101,6 +101,7 @@ This repository consists of my own  solutions for leetcode problems.
 | [1217-relative-sort-array](https://github.com/selva-27-22/MY-LEETCODE-SOLUTIONS/tree/master/1217-relative-sort-array) |
 | [1254-number-of-closed-islands](https://github.com/selva-27-22/MY-LEETCODE-SOLUTIONS/tree/master/1254-number-of-closed-islands) |
 | [1407-group-the-people-given-the-group-size-they-belong-to](https://github.com/selva-27-22/MY-LEETCODE-SOLUTIONS/tree/master/1407-group-the-people-given-the-group-size-they-belong-to) |
+| [1720-decode-xored-array](https://github.com/selva-27-22/MY-LEETCODE-SOLUTIONS/tree/master/1720-decode-xored-array) |
 | [1741-sort-array-by-increasing-frequency](https://github.com/selva-27-22/MY-LEETCODE-SOLUTIONS/tree/master/1741-sort-array-by-increasing-frequency) |
 | [1791-richest-customer-wealth](https://github.com/selva-27-22/MY-LEETCODE-SOLUTIONS/tree/master/1791-richest-customer-wealth) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/selva-27-22/MY-LEETCODE-SOLUTIONS/tree/master/1814-count-nice-pairs-in-an-array) |
@@ -167,6 +168,7 @@ This repository consists of my own  solutions for leetcode problems.
 | [0231-power-of-two](https://github.com/selva-27-22/MY-LEETCODE-SOLUTIONS/tree/master/0231-power-of-two) |
 | [0318-maximum-product-of-word-lengths](https://github.com/selva-27-22/MY-LEETCODE-SOLUTIONS/tree/master/0318-maximum-product-of-word-lengths) |
 | [0371-sum-of-two-integers](https://github.com/selva-27-22/MY-LEETCODE-SOLUTIONS/tree/master/0371-sum-of-two-integers) |
+| [1720-decode-xored-array](https://github.com/selva-27-22/MY-LEETCODE-SOLUTIONS/tree/master/1720-decode-xored-array) |
 | [1993-sum-of-all-subset-xor-totals](https://github.com/selva-27-22/MY-LEETCODE-SOLUTIONS/tree/master/1993-sum-of-all-subset-xor-totals) |
 | [2766-find-the-prefix-common-array-of-two-arrays](https://github.com/selva-27-22/MY-LEETCODE-SOLUTIONS/tree/master/2766-find-the-prefix-common-array-of-two-arrays) |
 ## Combinatorics
