@@ -56,6 +56,7 @@ This repository consists of my own  solutions for leetcode problems.
 | [3606-coupon-code-validator](https://github.com/selva-27-22/MY-LEETCODE-SOLUTIONS/tree/master/3606-coupon-code-validator) |
 | [3713-longest-balanced-substring-i](https://github.com/selva-27-22/MY-LEETCODE-SOLUTIONS/tree/master/3713-longest-balanced-substring-i) |
 | [3794-reverse-string-prefix](https://github.com/selva-27-22/MY-LEETCODE-SOLUTIONS/tree/master/3794-reverse-string-prefix) |
+| [3931-check-adjacent-digit-differences](https://github.com/selva-27-22/MY-LEETCODE-SOLUTIONS/tree/master/3931-check-adjacent-digit-differences) |
 ## Simulation
 |  |
 | ------- |
